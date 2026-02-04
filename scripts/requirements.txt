@@ -1,0 +1,3 @@
+playwright>=1.40.0
+beautifulsoup4>=4.12.0
+readability-lxml>=0.8.1
